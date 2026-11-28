@@ -4,7 +4,6 @@ import { useIsMobile } from "@/app-hooks/use-is-mobile";
 import { useScrollDirection } from "@/app-hooks/use-scroll-direction";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Weather } from "../weather";
 import { motion, useAnimation } from "motion/react";
 import { sitemap } from "./sitemap";
 import { Menu, X } from "lucide-react";
@@ -59,7 +58,7 @@ export const Header = () => {
       className="fixed top-0 left-0 right-0 z-[100] isolate pointer-events-auto"
       style={{ pointerEvents: shouldShow ? "auto" : "none" }}
     >
-      <div className="relative z-20 px-6 md:px-24 flex justify-between m-auto max-w-screen-2xl items-center h-20">
+      <div className="relative z-20 px-6 xl:px-0 flex justify-between m-auto max-w-screen-2xl items-center h-20">
         <Link
           href="/"
           onClick={() => setMenuOpen(false)}
@@ -72,7 +71,7 @@ export const Header = () => {
               boxShadow: "inset 0px 0px 10px 1px rgba(255, 255, 255, 0.25)",
               backdropFilter: "blur(20px)",
             }}
-            className="relative rounded-full mt-4 w-12 h-12 flex flex-col items-center justify-center lg:hidden"
+            className="relative rounded-full mt-4 lg:mt-0 w-12 h-12 flex flex-col items-center justify-center"
           >
             <span
               className={`${
@@ -82,21 +81,10 @@ export const Header = () => {
               Y
             </span>
           </div>
-          <span className="hidden lg:inline uppercase font-climate-crisis text-md">
-            Lampang
-          </span>
-          <div className="hidden lg:flex">
-            <Weather weatherCode={weather.data?.current?.weatherCode ?? 0} />
-          </div>
+          <span className="md:flex hidden">Yanisa P.</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-20 ml-auto">
-          <a
-            href="mailto:yanisa21@live.com"
-            className="uppercase hover:text-gray-300"
-          >
-            yanisa21@live.com
-          </a>
           {navItems.map((item) => (
             <Link
               href={item.href}
