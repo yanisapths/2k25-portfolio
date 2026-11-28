@@ -6,11 +6,9 @@ import { FeaturedWorks } from "@/components/home/featured-works/FeaturedWorks";
 import Home from "@/components/home/Home";
 import { Material } from "@/components/home/materials/Material";
 import { Certificates } from "@/components/home/certificates/Certificates";
-import { Overview } from "@/components/home/my-space/Overview";
 import { CopyrightFooter } from "@/components/navigation/footer";
 import { Header } from "@/components/navigation/header";
 
-import { Leva } from "leva";
 import dynamic from "next/dynamic";
 
 const StarField = dynamic(
@@ -26,8 +24,6 @@ export default function HomePage() {
 
   return (
     <div className="scroll-smooth">
-      <Leva collapsed hidden={true} />
-
       <div className="fixed inset-0 z-0 pointer-events-none" aria-hidden>
         {enableHeavyFx && <StarField />}
         <Background />

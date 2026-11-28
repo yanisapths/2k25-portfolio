@@ -33,17 +33,17 @@ export const ContactScreen = () => {
         <div className="relative z-10 flex flex-col gap-8 md:text-2xl max-w-screen-md justify-center h-full lg:h-screen m-auto p-8 mt-16 lg:mt-0 text-xl">
           <div>
             Hi, I'm Yanisa ☺︎ <br />
-            I'm a full-stack engineer based in Bangkok and Lampang, Thailand.
-            Currently, I'm exploring 3D website development and drawing
-            inspiration from many creative artists who craft fascinating
-            software and digital art pieces.
+            I&apos;m a full-stack engineer in Bangkok, Thailand, currently at
+            Arise by INFINITAS.
           </div>
+
           <div>
-            In my free time, I love working on creative side
-            projects—experimenting with motion, animation, and 3D effects to
-            make websites visually engaging and eventually turn this passion
-            into my professional career.
+          I build web products, and before and after my
+            9-to-6 job I spend the rest of my time on design, creative project
+            development, learning, and the details that make a product feel
+            alive.
           </div>
+  
           <div>
             Off-screen, you'll often find me running, playing tennis, or
             training Muay Thai.

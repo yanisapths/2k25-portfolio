@@ -19,7 +19,7 @@ const languages = [
 export const Certificates = () => {
   return (
     <ScrollFadeIn>
-      <div className="flex w-full flex-col items-center px-5 py-28 md:px-10">
+      <div className="flex w-full flex-col items-center px-5  md:px-10">
         <div className="flex w-full max-w-5xl flex-col gap-12">
           <section>
             <p className="text-[11px] uppercase tracking-[0.22em] text-teal-300">

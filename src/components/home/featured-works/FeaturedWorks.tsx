@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import { useRef } from "react";
 import Card from "./Card";
 import { useScroll } from "motion/react";
 export const FeaturedWorks = () => {
