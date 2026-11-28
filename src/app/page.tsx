@@ -5,6 +5,7 @@ import { Background } from "@/components/home/background/Background";
 import { FeaturedWorks } from "@/components/home/featured-works/FeaturedWorks";
 import Home from "@/components/home/Home";
 import { Material } from "@/components/home/materials/Material";
+import { Certificates } from "@/components/home/certificates/Certificates";
 import { Overview } from "@/components/home/my-space/Overview";
 import { CopyrightFooter } from "@/components/navigation/footer";
 import { Header } from "@/components/navigation/header";
@@ -37,7 +38,8 @@ export default function HomePage() {
 
       <div className="relative z-10 lg:flex lg:flex-col lg:h-auto lg:w-screen lg:items-center lg:justify-center">
         <Home />
-        <Overview />
+        <Certificates />
+        {/* <Overview /> */}
         <FeaturedWorks />
         <Material />
         <CopyrightFooter />
