@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import React from "react";
+import { ArrowUpRight } from "lucide-react";
 import { Card } from "./Card";
 import { archiveExperimentLink } from "@/components/navigation/sitemap";
 
@@ -43,6 +43,19 @@ export const Material = () => {
             </motion.div>
           ))}
         </div>
+        <motion.a
+          href="https://yanisa-archive.vercel.app"
+          target="_blank"
+          rel="noreferrer"
+          className="mt-12 inline-flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-white/80 transition-colors hover:text-white"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.45 }}
+          viewport={{ once: false }}
+        >
+          View experiment projects
+          <ArrowUpRight size={16} />
+        </motion.a>
       </div>
     </div>
   );

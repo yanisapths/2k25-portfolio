@@ -91,12 +91,6 @@ export const Header = () => {
         </Link>
 
         <div className="hidden md:flex items-center gap-20 ml-auto">
-          <a
-            href="mailto:yanisa21@live.com"
-            className="uppercase hover:text-gray-300"
-          >
-            yanisa21@live.com
-          </a>
           {navItems.map((item) => (
             <Link
               href={item.href}

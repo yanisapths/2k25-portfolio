@@ -1,4 +1,4 @@
-export const archiveLink = "https://yanisa-archive.vercel.app";
+export const archiveLink = "/projects";
 export const archiveExperimentLink =
   "https://yanisa-archive.vercel.app/experiments";
 
@@ -8,17 +8,16 @@ export const sitemap = [
   //   href: "/works",
   // },
   {
-    label: "ABOUT",
-    href: "/about",
-  },
-  {
-    label: "ARCHIVE",
-    href: `${archiveLink}`,
-    isExternal: true,
+    label: "PROJECTS",
+    href: archiveLink,
   },
   {
     label: "CV/RESUME",
     href: "/images/resume.pdf",
     isExternal: true,
   },
+  {
+    label: "CONTACT",
+    href: "/contact",
+  }
 ];

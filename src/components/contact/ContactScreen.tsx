@@ -17,7 +17,7 @@ const StarField = dynamic(
   { ssr: false }
 );
 
-const AboutPage = () => {
+export const ContactScreen = () => {
   const isMobile = useIsMobile();
   const enableHeavyFx = isMobile === false;
 
@@ -85,5 +85,3 @@ const AboutPage = () => {
     </div>
   );
 };
-
-export default AboutPage;

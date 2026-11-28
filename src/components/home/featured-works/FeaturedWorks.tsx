@@ -34,15 +34,6 @@ export const FeaturedWorks = () => {
 
 const projects = [
   {
-    title: "Olive Platform",
-    timeline: "Nov 2023 - Sep 2023",
-    description:
-      "A platform that helps physical therapy clinics and their customers by making the appointment process easier and more efficient. Customers can use the app to find clinics, book appointments, and see pricing.",
-    src: "1.png",
-    link: "",
-    stacks: ["next", "express", "mongo"],
-  },
-  {
     title: "Lampang Guidebook",
     timeline: "July 2025 - Ongoing",
     description:
