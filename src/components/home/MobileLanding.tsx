@@ -25,10 +25,10 @@ const socials = [
 ];
 
 const featured: { key: string; label?: string; useRepo?: boolean }[] = [
+  { key: "cve-scanner", useRepo: true },
   { key: "Groundwork AI Agent", useRepo: true },
   { key: "clubs-co" },
   { key: "lampang-abundance", label: "Lampang Guidebook" },
-  { key: "mystery-chocolate" },
 ];
 
 function projectHref(project: ArchiveProject, useRepo?: boolean) {

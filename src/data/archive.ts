@@ -19,6 +19,19 @@ export type ArchiveProject = {
 
 export const archiveProjects: ArchiveProject[] = [
   {
+    name: "cve-scanner",
+    description:
+      "Scan repos for dependency and container vulnerabilities with OSV, npm audit, Trivy, CISA KEV flags, and optional AI risk assessment.",
+    year: 2026,
+    updated: "2026-12-13T06:54:28Z",
+    visibility: "public",
+    madeAt: "Personal",
+    builtWith: ["Go", "Next.js", "OSV", "Trivy"],
+    language: "Go",
+    license: "MIT",
+    repo: "https://github.com/yanisapths/cve-scanner",
+  },
+  {
     name: "Groundwork AI Agent",
     description:
       "An AI system analyst with grounded tools and a workflow for development.",
@@ -142,4 +155,5 @@ export const archiveProjects: ArchiveProject[] = [
 export const languageColor: Record<string, string> = {
   TypeScript: "#3178c6",
   JavaScript: "#f1e05a",
+  Go: "#00add8",
 };
